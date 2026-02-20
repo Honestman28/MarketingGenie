@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Genie - MultiLang Post Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Marketing Genie ✨</h1>
+
+        <label for="language">Choose Language:</label>
+        <select id="language">
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+            <option value="fr">Français</option>
+            <option value="es">Español</option>
+        </select>
+
+        <textarea id="inputIdea" placeholder="Enter your idea here..."></textarea>
+        <button id="generateBtn">Generate Post</button>
+
+        <div id="results">
+            <h3>Generated Post:</h3>
+            <p id="postText"></p>
+            <button id="copyBtn">Copy</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
